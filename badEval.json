@@ -1,0 +1,37 @@
+[
+  {
+    "id": "phys-002",
+    "domain": "condensed_matter",
+    "question": "Describe the theoretical framework for topological insulators. Explain the role of time-reversal symmetry, the Z2 topological invariant, and how bulk-boundary correspondence guarantees the existence of gapless surface states. Give a concrete example of a material that realizes this physics.",
+    "rubric": {
+      "max_score": 10,
+      "criteria": [
+        {
+          "name": "framework",
+          "points": 2,
+          "description": "Explains that topological insulators are band insulators whose electronic structure is characterized by a topological invariant that distinguishes them from trivial insulators, with the topology arising from spin-orbit coupling."
+        },
+        {
+          "name": "time_reversal",
+          "points": 2,
+          "description": "Explains that time-reversal symmetry (T^2 = -1 for spin-1/2 fermions) enforces Kramers degeneracy at time-reversal invariant momenta, protecting the topological phase against perturbations that preserve this symmetry."
+        },
+        {
+          "name": "z2_invariant",
+          "points": 2,
+          "description": "Correctly describes the Z2 invariant as a binary classification (trivial vs nontrivial) computed from the band structure, e.g., via parity eigenvalues at TRIM points (Fu-Kane formula) or via counting partner-switching in the surface Brillouin zone."
+        },
+        {
+          "name": "bulk_boundary",
+          "points": 2,
+          "description": "Explains bulk-boundary correspondence: a change in topological invariant across an interface necessitates gap closure, producing robust gapless surface/edge states (e.g., helical Dirac cone) that cannot be gapped without breaking time-reversal symmetry."
+        },
+        {
+          "name": "material_example",
+          "points": 2,
+          "description": "Gives a correct material example (e.g., Bi2Se3, Bi2Te3, HgTe/CdTe quantum wells) with at least one specific physical detail such as the single Dirac cone surface spectrum or the band inversion mechanism."
+        }
+      ]
+    }
+  }
+]

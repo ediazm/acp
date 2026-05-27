@@ -1,0 +1,137 @@
+========================================================================
+  PHYSICS EVAL RESULTS
+  2026-05-25 14:40  |  Model: claude-sonnet-4-20250514
+========================================================================
+
+┌─ [phys-002] CONDENSED MATTER
+│
+│  Question:
+│    Describe the theoretical framework for topological insulators. Explain the role of time-reversal symmetry, the Z2 topological invariant, and how bulk-boundary correspondence guarantees the existence of gapless surface states. Give a concrete example of a material that realizes this physics.
+│
+│  Answer:
+│    # Theoretical Framework for Topological Insulators
+│    
+│    ## Overview
+│    
+│    Topological insulators (TIs) represent a revolutionary class of materials that are insulating in the bulk but host conducting surface states protected by topology. The theoretical framework combines concepts from condensed matter physics and topology to understand these exotic quantum phases.
+│    
+│    ## Time-Reversal Symmetry
+│    
+│    **Role and Importance:**
+│    - Time-reversal symmetry (TRS) is the cornerstone of topological insulators
+│    - Under time-reversal operation T: **k** → -**k** and spin **S** → -**S**
+│    - For spinful electrons: T = iσ_y K (where K is complex conjugation)
+│    - Key property: T² = -1 for fermions (Kramers theorem)
+│    
+│    **Kramers Degeneracy:**
+│    - At time-reversal invariant momenta (TRIM), states come in Kramers pairs
+│    - These pairs cannot be gapped without breaking TRS
+│    - Creates robust degeneracies that protect topological behavior
+│    
+│    ## Z₂ Topological Invariant
+│    
+│    **Mathematical Foundation:**
+│    The Z₂ invariant ν distinguishes topological from trivial insulators:
+│    
+│    ```
+│    (-1)^ν = ∏ᵢ √[det[w(Γᵢ)]]
+│    ```
+│    
+│    where w(Γᵢ) is the sewing matrix at TRIM points.
+│    
+│    **Physical Meaning:**
+│    - ν = 0: Trivial insulator
+│    - ν = 1: Topological insulator
+│    - Unlike Chern numbers (integers), Z₂ gives binary classification
+│    - Robust against TRS-preserving perturbations
+│    - Can be calculated from:
+│      - Berry phases around closed loops in k-space
+│      - Parity eigenvalues at TRIM points
+│      - Wilson loop methods
+│    
+│    ## Bulk-Boundary Correspondence
+│    
+│    **Fundamental Principle:**
+│    The bulk topology dictates boundary physics through an exact correspondence:
+│    
+│    **Topological Protection:**
+│    - Bulk gap + non-trivial Z₂ invariant → gapless surface states guaranteed
+│    - Surface states cannot be gapped without either:
+│      1. Closing the bulk gap, or
+│      2. Breaking time-reversal symmetry
+│    
+│    **Surface State Properties:**
+│    - Odd number of Dirac cones at surface
+│    - Linear dispersion: E = ±v_F|**k**|
+│    - Helical spin texture: **S** ⊥ **k**
+│    - Backscattering forbidden for non-magnetic impurities
+│    
+│    ## Effective Theory
+│    
+│    **Surface Hamiltonian:**
+│    ```
+│    H_surf = v_F(σₓk_y - σ_yk_x)
+│    ```
+│    
+│    This describes a single Dirac cone with:
+│    - Fermi velocity v_F
+│    - Spin-momentum locking
+│    - Protection against elastic backscattering
+│    
+│    ## Concrete Example: Bi₂Te₃
+│    
+│    **Material Properties:**
+│    - Rhombohedral crystal structure (R3̄m space group)
+│    - Layered van der Waals material
+│    - Bulk gap: ~150-300 meV
+│    - Strong spin-orbit coupling from heavy elements
+│    
+│    **Electronic Structure:**
+│    - Band inversion between Bi p_z and Te p orbitals
+│    - Single Dirac cone at Γ̄ point of surface Brillouin zone
+│    - Surface state velocity: v_F ≈ 4 × 10⁵ m/s
+│    - Z₂ = (1;000) - strong topological insulator
+│    
+│    **Experimental Signatures:**
+│    - ARPES measurements reveal Dirac cone dispersion
+│    - Quantum oscillations in magnetotransport
+│    - Weak antilocalization in conductivity
+│    - Universal conductance fluctuations
+│    
+│    **Other Notable Examples:**
+│    - **Bi₂Se₃**: Prototype 3D TI, simple surface band structure
+│    - **Bi₁₋ₓSbₓ**: First predicted 3D TI, complex surface states
+│    - **HgTe quantum wells**: 2D topological insulator
+│    
+│    ## Applications and Significance
+│    
+│    **Fundamental Physics:**
+│    - Platform for studying Dirac fermions
+│    - Potential host for Majorana fermions
+│    - Axion electrodynamics
+│    
+│    **Technological Applications:**
+│    - Spintronics devices
+│    - Quantum computing components
+│    - Low-power electronics
+│    
+│    The theoretical framework of topological insulators represents a beautiful marriage of topology and condensed matter physics, providing both fundamental insights into quantum matter and promising technological applications.
+│
+│  Scores:
+│    Framework                      2 pt(s)
+│      → Clearly explains that topological insulators are band insulators characterized by topological invariants distinguishing them from trivial insulators, with topology arising from spin-orbit coupling.
+│    Time Reversal                  2 pt(s)
+│      → Correctly explains T² = -1 for fermions and how this enforces Kramers degeneracy at TRIM points, protecting the topological phase.
+│    Z2 Invariant                   2 pt(s)
+│      → Provides the mathematical formula for Z₂ invariant, explains binary classification (ν = 0/1), and mentions calculation methods including parity eigenvalues at TRIM points.
+│    Bulk Boundary                  2 pt(s)
+│      → Clearly explains that bulk topology dictates boundary physics and that surface states cannot be gapped without closing bulk gap or breaking time-reversal symmetry.
+│    Material Example               2 pt(s)
+│      → Provides Bi₂Te₃ as concrete example with specific details including single Dirac cone at Γ̄ point, band inversion mechanism between Bi pz and Te p orbitals, and surface state velocity.
+│
+│  Score: 10/10  [████████████████████] 100%
+└──────────────────────────────────────────────────────────────────────
+
+========================================================================
+  TOTAL SCORE:  10/10  [████████████████████]  100%
+========================================================================

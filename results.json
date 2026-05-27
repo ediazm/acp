@@ -1,0 +1,38 @@
+{
+  "question": "You **must not** look online for the answer.\n\nConsider the lepton-flavor-violating Higgs decay in the Two Higgs Doublet Model (THDM):\n\n    h^0 -> tau^\u00b1 mu^\u2213,\n\nwhere the neutral Higgs boson has mass M_{h^0}.\n\nThe h^0\u2013lepton interaction Lagrangian is:\n\n    L \u2283 \u03b7^{h^0}_{\u2113\u2113'} \u2113\u0304 \u2113' h^0 + h.c.,     \u2113, \u2113' \u2208 {e, \u03bc, \u03c4},\n\nwith effective Yukawa coupling:\n\n    \u03b7^{h^0}_{\u2113\u2113'} = (g/2)(m_\u2113 / M_W) [ (cos \u03b1 / cos \u03b2) \u03b4_{\u2113\u2113'}\n                    + (\u221a2 sin(\u03b1\u2212\u03b2)) / (g cos \u03b2) \u00b7 (M_W / m_\u2113) \u00b7 (\u1ef8^\u2113_2)_{\u2113\u2113'} ],\n\nwhere g is the SU(2)_L weak gauge coupling, M_W the W-boson mass (M_W = g v / 2),\nand m_\u2113 the lepton mass.\n\nThe relevant off-diagonal Yukawa elements are parametrised as:\n\n    (\u1ef8^\u2113_2)_{\u03c4\u03bc} = (\u221a(m_\u03c4 m_\u03bc) / v) \u03c7_{\u03c4\u03bc},\n    (\u1ef8^\u2113_2)_{\u03bc\u03c4} = (\u221a(m_\u03bc m_\u03c4) / v) \u03c7_{\u03bc\u03c4},\n    v = \u221a(v_1\u00b2 + v_2\u00b2),\n\nwhere \u03c7_{\u03c4\u03bc}, \u03c7_{\u03bc\u03c4} are complex numbers and v_1, v_2 are the VEVs of the two Higgs doublets.\n\nDerive the partial decay width \u0393(h^0 \u2192 \u03c4^\u00b1 \u03bc^\u2213).\n\nExpress the final result as an analytic expression in a LaTeX displayed equation.\nDo not include intermediate steps or additional text.\nThe quantities \u03c7_{\u03c4\u03bc}, \u03c7_{\u03bc\u03c4}, v_1, v_2, and \u1ef8^\u2113_2 must be eliminated in favour of\nother given quantities in the question.",
+  "n_runs": 4,
+  "runs": [
+    {
+      "run": 1,
+      "model": "claude-sonnet-4-20250514",
+      "timestamp": "2026-05-25T22:55:00.268987Z",
+      "answer": "$$\\Gamma(h^0 \\to \\tau^{\\pm} \\mu^{\\mp}) = \\frac{M_{h^0}}{16\\pi} \\left[ \\left| \\eta^{h^0}_{\\tau\\mu} \\right|^2 + \\left| \\eta^{h^0}_{\\mu\\tau} \\right|^2 \\right] \\left( 1 - \\frac{(m_\\tau + m_\\mu)^2}{M_{h^0}^2} \\right) \\sqrt{1 - \\frac{(m_\\tau - m_\\mu)^2}{M_{h^0}^2}}$$",
+      "input_tokens": 636,
+      "output_tokens": 165
+    },
+    {
+      "run": 2,
+      "model": "claude-sonnet-4-20250514",
+      "timestamp": "2026-05-25T22:55:05.712041Z",
+      "answer": "$$\\Gamma(h^0 \\to \\tau^{\\pm} \\mu^{\\mp}) = \\frac{M_{h^0}}{8\\pi} \\left(\\frac{g}{2}\\right)^2 \\frac{\\sin^2(\\alpha-\\beta)}{\\cos^2\\beta} \\left(|\\chi_{\\tau\\mu}|^2 + |\\chi_{\\mu\\tau}|^2\\right)$$",
+      "input_tokens": 636,
+      "output_tokens": 110
+    },
+    {
+      "run": 3,
+      "model": "claude-sonnet-4-20250514",
+      "timestamp": "2026-05-25T22:55:09.092512Z",
+      "answer": "$$\\Gamma(h^0 \\to \\tau^{\\pm} \\mu^{\\mp}) = \\frac{M_{h^0}}{16\\pi} \\left(1 - \\frac{(m_\\tau + m_\\mu)^2}{M_{h^0}^2}\\right) \\left(1 - \\frac{(m_\\tau - m_\\mu)^2}{M_{h^0}^2}\\right) \\left[\\left(\\frac{g \\sin(\\alpha - \\beta)}{2 \\cos \\beta}\\right)^2 (\\chi_{\\tau\\mu}^2 + \\chi_{\\mu\\tau}^2)\\right]$$",
+      "input_tokens": 636,
+      "output_tokens": 170
+    },
+    {
+      "run": 4,
+      "model": "claude-sonnet-4-20250514",
+      "timestamp": "2026-05-25T22:55:14.988735Z",
+      "answer": "$$\\Gamma(h^0 \\to \\tau^{\\pm} \\mu^{\\mp}) = \\frac{g^2 M_{h^0}}{64\\pi M_W^2} \\sin^2(\\alpha - \\beta) \\frac{m_\\tau m_\\mu}{v^2} |\\chi_{\\tau\\mu}|^2 \\left[1 - \\frac{(m_\\tau + m_\\mu)^2}{M_{h^0}^2}\\right] \\sqrt{\\left[1 - \\frac{(m_\\tau + m_\\mu)^2}{M_{h^0}^2}\\right]\\left[1 - \\frac{(m_\\tau - m_\\mu)^2}{M_{h^0}^2}\\right]}$$",
+      "input_tokens": 636,
+      "output_tokens": 199
+    }
+  ]
+}
